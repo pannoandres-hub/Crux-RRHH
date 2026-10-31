@@ -1,0 +1,6 @@
+{
+  "summary":  "Plan de implementación revisado y perfeccionado: arquitectura consolidada donde los módulos se integran fluidamente en la estructura existente de Crux (Portal de Empleos con Kanban/STAR/Matching; Desarrollo de Personal y Potencial unificando 9-Box, Psicometría y E-Learning; Clima Laboral y Bienestar Organizacional unificando encuestas editables, CBI y planes de acción para Admin/Jefes/Colaboradores; Onboarding Journey Quest con organigrama jerárquico no duplicado y selector de envío de documentos firmados; Gestión avanzada de Usuarios y Contraseñas con control granular de accesos; y módulo de Recibos y Documentos con encuestas de offboarding).",
+  "updatedAt":  "2026-10-27T04:16:43.114704129Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}

@@ -1,0 +1,6 @@
+{
+  "name": "RRHHCrux Enterprise Suite",
+  "description": "Plataforma All-In-One Enterprise de Gestión de Personas, Core HR, Clima y Bienestar Organizacional, Onboarding Jerárquico, Matriz 9-Box, Psicometría Científica, Mediación y E-Learning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
